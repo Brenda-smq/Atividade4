@@ -1,0 +1,72 @@
+/* Exercício 4 - deixando a página com a nossa cara */
+
+/* body: a página inteira */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #C2F7E9;
+    color: #222222;
+    margin: 0;
+}
+
+
+/*header: o cabeçalho lá de cima */
+header {
+    background-color: #827AC5;
+    color: white;
+    padding: 24px ;
+    text-align: center;
+}
+
+/* .card: o ponto quer dizer que é uma classe */
+.card4 {
+    background-color: white;
+    border: 1px solid #dddddd;
+    color: #006C58;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 600px;
+}
+
+.card3 {
+    background-color: white;
+    border: 1px solid #dddddd;
+    color: #050093;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 600px;
+}
+
+.card2 {
+    background-color: white;
+    border: 1px solid #dddddd;
+    color: #BC009A;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 600px;
+}
+
+
+
+.card1 {
+    background-color: rgb(252, 212, 252);
+    border: 1px solid #dddddd;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 600px;
+}
+
+
+
+/* cor do link */
+a {
+    color: #3d3bf3;
+}
+
+/* :hover = quando o mouse passa por cima */
+a:hover {
+    color: #f2f4f8;
+}
