@@ -17,6 +17,15 @@ header {
     text-align: center;
 }
 
+.card5 {
+    background-color: rgb(255, 255, 255);
+    border: 1px solid #dddddd;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 600px;
+}
+
 /* .card: o ponto quer dizer que é uma classe */
 .card4 {
     background-color: white;
